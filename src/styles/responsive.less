@@ -1,0 +1,22 @@
+@import 'variaveis.less';
+
+@media screen and (max-width:~"@{max-width}") {
+    .container {
+        max-width: 80%;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 48.5%);
+        column-gap: 3%;
+    }
+}
+
+@media screen and (max-width:~ "@{small-breakpoint}") {
+    .products {
+        display: block;
+    }
+
+    .product-item {
+        margin-bottom: 32px;
+    }
+}
